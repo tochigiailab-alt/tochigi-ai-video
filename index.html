@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="とちぎ人工知能研究所のAI動画制作。企業・店舗のPR、地域活動、教育、SNS・YouTube、写真からの動画制作を、人との対話を大切にしてご提案します。">
+<title>AI動画制作｜とちぎ人工知能研究所</title>
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#eef5fc;color:#19344e;font-family:'Yu Gothic','Hiragino Kaku Gothic ProN',Meiryo,sans-serif;line-height:1.95}
+.hero{padding:78px 20px 75px;text-align:center;background:radial-gradient(ellipse at 50% 30%,#21649a 0%,#123a67 42%,#07162c 100%);color:white;overflow:hidden;perspective:900px}
+.eyebrow{font-size:.8rem;letter-spacing:.27em;color:#a5e7ff;margin:0 0 13px;animation:rise 1.35s both}
+h1{font-size:clamp(2.2rem,7vw,4rem);margin:0 0 14px;line-height:1.5;color:#fff;font-weight:900;letter-spacing:.07em;text-shadow:0 2px 0 #7bb9df,0 5px 0 #427ead,0 8px 0 #1c4a78,0 15px 24px #031329,0 0 30px #6fcfff;animation:rise3d 1.8s cubic-bezier(.18,.72,.2,1) both}
+.hero-sub{margin:0;font-size:clamp(1.06rem,2.7vw,1.5rem);font-weight:800;color:#e4f7ff;animation:rise 1.6s .45s both}
+.hero-short{max-width:750px;margin:20px auto 0;color:#c3e5ff;animation:rise 1.6s .8s both}
+main{max-width:970px;margin:auto;padding:42px 18px 70px}
+.intro{text-align:center;margin:0 0 40px;padding:22px 15px}
+.intro .lead{font-weight:900;color:#07599d;font-size:clamp(1.25rem,3vw,1.75rem)}
+p{margin:0 0 17px}
+.callout{font-weight:800;color:#075897;background:#e5f3ff;border-left:5px solid #2ca2e4;border-radius:8px;padding:16px 20px;margin:20px 0}
+.card{margin:0 0 28px;padding:34px 34px 30px;background:white;border:1px solid #d4e6f3;border-radius:20px;box-shadow:0 12px 30px rgba(10,48,88,.12)}
+.card h2{font-size:clamp(1.25rem,3.1vw,1.7rem);color:#075795;line-height:1.55;margin:0 0 10px}
+.card h3{font-size:1.1rem;color:#164c77;margin:0 0 22px}
+.card .num{display:inline-flex;align-items:center;justify-content:center;background:#dcedff;border-radius:50%;width:2.2em;height:2.2em;font-size:.72em;margin-right:.5em;vertical-align:middle}
+.ending{background:linear-gradient(130deg,#081a36,#18517b);color:#e4f2ff;border-radius:20px;padding:44px 30px;text-align:center;box-shadow:0 12px 32px rgba(4,29,59,.2)}
+.ending h2{font-size:clamp(1.35rem,3.3vw,1.85rem);color:#fff;line-height:1.5;margin:0 0 25px}
+.ending h3{font-size:1.25rem;color:#fff;margin:30px 0 12px}
+.ending strong{color:white}
+.contact{display:inline-block;margin:20px auto 4px;padding:14px 32px;border-radius:999px;background:linear-gradient(#2eb0ff,#0874ba);border:1px solid #87d7ff;box-shadow:0 5px 0 #073e68,0 10px 23px #061a37;color:#fff!important;text-decoration:none;font-size:1.1rem;font-weight:800;transition:transform .2s,box-shadow .2s}
+.contact:hover,.contact:focus-visible{transform:translateY(-4px);box-shadow:0 9px 0 #073e68,0 15px 25px #061a37}
+.back{display:block;text-align:center;margin:22px auto 0;color:#13629f}
+footer{text-align:center;padding:25px;color:#54718a;font-size:.9rem}
+@keyframes rise3d{from{opacity:0;transform:translateY(72px) rotateX(20deg) scale(.88);filter:blur(7px)}to{opacity:1;transform:none;filter:none}}
+@keyframes rise{from{opacity:0;transform:translateY(45px);filter:blur(5px)}to{opacity:1;transform:none;filter:none}}
+/* スクロール時に各カードが下からふわっと現れる */
+.reveal {opacity:1;transform:none}
+.js-motion .reveal {opacity:0;transform:translate3d(0,75px,0) scale(.955);filter:blur(7px);transition:opacity 1.25s ease,transform 1.25s cubic-bezier(.19,1,.22,1),filter 1.25s ease;will-change:opacity,transform,filter}
+.js-motion .reveal.is-visible {opacity:1;transform:translate3d(0,0,0) scale(1);filter:blur(0)}
+.js-motion .reveal.is-visible .callout {animation:calloutGlow 1.2s .35s both}
+@keyframes calloutGlow {from{box-shadow:0 0 0 rgba(33,145,215,0)}to{box-shadow:0 6px 20px rgba(33,145,215,.10)}}
+@media(max-width:600px){.hero{padding:55px 15px}.card{padding:27px 20px}.ending{padding:35px 20px}main{padding-top:25px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important;opacity:1!important;transform:none!important;filter:none!important}}
+
+.hero{background:radial-gradient(ellipse at 50% 30%,#256b9e 0%,#12385f 45%,#07152e 100%)}
+.hero-short{font-size:1.07rem}
+</style>
+</head>
+<body>
+<header class="hero">
+<p class="eyebrow">TOCHIGI AI INSTITUTE · AI VIDEO CREATION</p>
+<h1>AI動画制作</h1>
+<p class="hero-sub">あなたの想いが、映像になる。</p>
+<p class="hero-short">想像した世界を、AIの力でカタチに。</p>
+</header>
+<main>
+<section class="intro reveal">
+<p class="lead">想像した世界を、AIの力でカタチに。</p>
+<p>「こんな動画をつくってみたい」</p>
+<p>「自分たちの活動を、もっと多くの人に知ってもらいたい」</p>
+<p>「写真や文章だけでは伝わらない魅力を、映像で届けたい」</p>
+<p>そんな想いを、AIの技術と人の創造力を組み合わせて、映像作品へとつなげます。</p>
+<p>とちぎ人工知能研究所では、AIを活用した動画制作を通じて、個人・企業・地域団体・教育機関などの情報発信を支援します。</p>
+<div class="callout">大切なのは、ただ動画をつくることではありません。伝えたい想いを、見る人の心に届けることです。</div>
+</section>
+<section class="card reveal">
+<h2><span class="num">01</span>企業・店舗のPR動画</h2>
+<h3>商品やサービスの魅力を、映像で伝える。</h3>
+<p>企業紹介、店舗紹介、商品PR、イベント告知、SNS広告など、目的や対象に合わせた動画制作をご提案します。</p>
+<p>短い動画でも印象に残る映像とメッセージを組み合わせ、企業やお店の魅力が伝わる作品を目指します。</p>
+<div class="callout">「知ってもらう」から「興味を持ってもらう」へ。</div>
+</section>
+<section class="card reveal">
+<h2><span class="num">02</span>地域活動・市民団体の紹介動画</h2>
+<h3>地域の想いを、映像で未来へつなぐ。</h3>
+<p>地域のお祭り、市民活動、講演会、ボランティア活動、各種イベントなどを紹介する動画を制作します。</p>
+<p>活動の目的や背景、参加する人々の想いを大切にしながら、分かりやすく親しみやすい映像表現を考えます。</p>
+<div class="callout">地域の小さな活動にも、大きな価値がある。その魅力を映像で広げます。</div>
+</section>
+<section class="card reveal">
+<h2><span class="num">03</span>教育・学習用動画</h2>
+<h3>難しい内容も、見て分かる、楽しく学べる。</h3>
+<p>歴史、科学、社会、英語、算数などの学習内容を、AIによるイラストやアニメーションを活用して分かりやすく表現します。</p>
+<p>子どもから大人まで、対象者の年齢や理解度に合わせた学習動画を目指します。</p>
+<div class="callout">「分からなかった」が「なるほど！」に変わる映像づくり。</div>
+</section>
+<section class="card reveal">
+<h2><span class="num">04</span>SNS・YouTube向け動画</h2>
+<h3>短い時間で、心をつかむ。</h3>
+<p>YouTube、Instagram、TikTok、Xなど、発信する媒体や目的に合わせた動画を制作します。</p>
+<p>短編動画、縦型動画、告知動画、活動紹介、チャンネル用のオープニングなど、伝えたい内容に応じた構成を考えます。</p>
+<div class="callout">思わず見たくなる。最後まで見たくなる。そして、誰かに伝えたくなる動画へ。</div>
+</section>
+<section class="card reveal">
+<h2><span class="num">05</span>写真・イラストからの動画制作</h2>
+<h3>一枚の写真から、物語が動き出す。</h3>
+<p>写真やイラスト、文章などを素材として、AIを活用した動きのある映像表現を制作します。</p>
+<p>思い出の写真、地域の風景、キャラクター、オリジナルのイラストなど、さまざまな素材を活用できます。</p>
+<div class="callout">静止したイメージに動きと物語を加え、新しい表現の可能性を広げます。</div>
+<p>※素材の利用許諾や肖像権・著作権などを確認したうえで制作します。</p>
+</section>
+<section class="card reveal">
+<h2>動画制作は、対話から始まります。</h2>
+<h3>AIの技術に、人の発想と想いを重ねる。</h3>
+<p>私たちは、AIにすべてを任せて動画をつくるのではありません。</p>
+<p>依頼される方との対話を通じて、制作する目的、伝えたい相手、映像の雰囲気、長さ、活用方法などを丁寧に伺います。</p>
+<p>そのうえで、企画・構成・映像表現を考え、AIの技術を生かしながら制作を進めます。</p>
+<p>また、AIで生成した映像には、実際の出来事とは異なる表現が含まれる場合があります。必要に応じて、AIによる演出・再構成であることを明示し、誤解を生まない情報発信を大切にします。</p>
+<div class="callout">AIが映像を生み出す時代だからこそ、人の想いと責任ある表現を大切にします。</div>
+</section>
+<section class="ending reveal">
+<h2>あなたのアイデアを、映像にしてみませんか。</h2>
+<p>「まだ具体的なイメージが決まっていない」</p>
+<p>「短い動画を一本つくってみたい」</p>
+<p>「自分たちの活動を動画で紹介したい」</p>
+<p>そんな段階からでも、ご相談いただけます。</p>
+<h3>小さなアイデアから、大きな可能性へ。</h3>
+<p>あなたの想いを、見る人の心に届く映像に。</p>
+<a class="contact" href="https://tochigi-ai.jimdofree.com/お問い合わせ">ご相談・お問い合わせ →</a>
+</section>
+<a class="back" href="https://tochigiailab-alt.github.io/tochigi-ai-services1/">← サービス総合案内に戻る</a>
+</main>
+<footer>© 2026 とちぎ人工知能研究所</footer>
+<script>
+(function () {
+  function start() {
+    if (!('IntersectionObserver' in window) ||
+        (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    var items = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+    if (!items.length) return;
+    // 画面外の項目だけ待機状態にする。表示中の項目は隠さない。
+    items.forEach(function (el) {
+      if (el.getBoundingClientRect().top < window.innerHeight - 30) {
+        el.classList.add('is-visible');
+      }
+    });
+    document.documentElement.classList.add('js-motion');
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.08, rootMargin: '0px 0px -35px 0px'});
+    items.forEach(function (el) {observer.observe(el)});
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', start);
+  } else {start();}
+})();
+</script>
+</body>
+</html>
